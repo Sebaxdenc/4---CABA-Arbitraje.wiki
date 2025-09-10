@@ -17,7 +17,7 @@ Aplicación web desarrollada con Spring Boot y Thymeleaf que permite la gestión
 
 ## Tecnologías Utilizadas
 
-- **Framework**: Spring Boot 3.x
+- **Framework**: Spring Boot 
 - **Template Engine**: Thymeleaf
 - **Base de Datos**: Spring Data JPA + H2
 - **Frontend**: Bootstrap + css + html 
@@ -30,7 +30,7 @@ Aplicación web desarrollada con Spring Boot y Thymeleaf que permite la gestión
 
 - Java 17 o superior
 - Maven 3.6+
-- Base de datos (H2 para desarrollo, MySQL/PostgreSQL para producción)
+- Base de datos (H2)
 
 ### Pasos de Instalación
 
