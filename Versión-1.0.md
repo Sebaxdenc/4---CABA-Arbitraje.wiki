@@ -44,13 +44,6 @@ mvn spring-boot:run
 
 La aplicación estará disponible en `http://localhost:8080`
 
-## Funcionalidades por Módulo
-
-### Panel de Administración
-- Dashboard con estadísticas generales
-- Gestión de usuarios y permisos
-- Configuración del sistema
-- Reportes y estadísticas
 
 ## Contribución
 
@@ -62,7 +55,8 @@ La aplicación estará disponible en `http://localhost:8080`
 
 ## Contacto
 
-- **Desarrollador**: [Tu nombre]
-- **Email**: [tu-email@ejemplo.com]
-- **Repositorio**: [URL del repositorio]
+- [Nicolás Ospina](https://github.com/niosto)
+- [Sebastián Medina](https://github.com/Sebaxdenc)
+- [Sara López](https://github.com/slopma)
+- [Paula Llanos](https://github.com/kirbchy)
 
