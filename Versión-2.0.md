@@ -1,66 +1,165 @@
-# Sistema de Entrenamiento CABA
+# Sistema de Gestión Deportiva CABA
 
-Sistema de gestión deportiva para la administración de torneos, equipos, árbitros y entrenadores. 
+Sistema integral de gestión deportiva para la administración de torneos, equipos, árbitros y entrenadores con funcionalidades avanzadas de seguimiento y reportería.
 
-## Descripción del Proyecto
+## 📋 Descripción del Proyecto
 
-Aplicación web desarrollada con Spring Boot y Thymeleaf que permite la gestión completa de actividades deportivas, incluyendo la asignación de árbitros, organización de torneos, registro de equipos y seguimiento de entrenadores.
+Aplicación web robusta desarrollada con **Spring Boot** y **Thymeleaf** que permite la gestión completa de actividades deportivas. El sistema ofrece herramientas para la asignación inteligente de árbitros, organización de torneos, registro de equipos, seguimiento de entrenadores, y monitoreo de condiciones climáticas para partidos.
 
-## Características Principales
+## ✨ Características Principales
 
-- **Panel de Administración**: Gestión centralizada de todo el sistema
-- **Gestión de Árbitros**: Registro, asignación y seguimiento de árbitros
-- **Administración de Equipos**: Control de equipos participantes
-- **Organización de Torneos**: Creación y gestión de competencias
-- **Control de Entrenadores**: Registro y seguimiento de entrenadores
-- **Reportes**: Estadísticas y reportes del sistema
-- Clima y temperatura, usando la API de https://open-meteo.com/ se ofrecen metricas del clima para los partidos futuros y pasados
+### Gestión Administrativa
+- **Panel de Administración Centralizado**: Control total del sistema desde una interfaz unificada
+- **Sistema de Autenticación y Autorización**: Gestión segura de usuarios con Spring Security
+- **Dashboard de Estadísticas**: Visualización de métricas clave del sistema
 
-## Tecnologías Utilizadas
+### Funcionalidades Deportivas
+- **Gestión de Árbitros**: Registro completo, asignación automatizada y seguimiento de árbitros
+- **Administración de Equipos**: Control detallado de equipos participantes y sus integrantes
+- **Organización de Torneos**: Creación, configuración y gestión de competencias deportivas
+- **Control de Entrenadores**: Registro, perfil y seguimiento de entrenadores
+- **Gestión de Partidos**: Programación, asignación y seguimiento de encuentros deportivos
 
-- **Framework**: Spring Boot 
+### Características Avanzadas
+- **Integración Climática**: Información meteorológica en tiempo real para partidos mediante la API de [Open-Meteo](https://open-meteo.com/)
+  - Temperatura y condiciones climáticas para partidos futuros
+  - Historial meteorológico de partidos pasados
+  - Códigos WMO para condiciones climáticas detalladas
+- **Sistema de Reportes**: Generación de estadísticas y reportes personalizados
+- **API RESTful**: Servicio de API complementario para integraciones externas
+
+## 🛠️ Tecnologías Utilizadas
+
+### Backend
+- **Framework**: Spring Boot 3.x
 - **Template Engine**: Thymeleaf
-- **Base de Datos**: Spring Data JPA + H2
-- **Frontend**: Bootstrap + css + html 
+- **ORM**: Spring Data JPA
+- **Base de Datos**: H2 (desarrollo)
 - **Seguridad**: Spring Security
 - **Build Tool**: Maven
 
-## Instalación
+### Frontend
+- **Framework CSS**: Bootstrap 5
+- **Lenguajes**: HTML5, CSS3, JavaScript
+- **Diseño Responsivo**: Mobile-first approach
+
+### Servicios Externos
+- **API Climática**: Open-Meteo API
+- **Infraestructura**: AWS EC2
+- **Contenedores**: Docker
+
+## 🚀 Instalación y Configuración
 
 ### Prerrequisitos
 
+```
 - Java 17 o superior
 - Maven 3.6+
-- Base de datos (H2)
+- Git
+- Docker (opcional, para despliegue)
+```
 
 ### Pasos de Instalación
 
-1. Clonar el repositorio
-2. Configurar application.properties
-3. Compilar el proyecto
-4. Ejecutar la aplicación
+1. **Clonar el repositorio**
+```bash
+git clone https://github.com/tu-usuario/caba-pro.git
+cd caba-pro
+```
+
+2. **Compilar el proyecto**
+```bash
+mvn clean install
+```
+
+3. **Ejecutar la aplicación**
 ```bash
 mvn spring-boot:run
 ```
 
-La aplicación estará disponible en `http://localhost:8080`
+4. **Acceder a la aplicación**
+   - URL: `http://localhost:8080`
+   - Consola H2: `http://localhost:8080/h2-console`
 
-## Despliegue
-La app está desplegada usando AWS en la direccion: http://44.210.108.213:8080. Puede usarse docker en el repo: niosto602/spring-arbitros  
-tambien se desarrollo una API en ExpressJS disponible en http://44.210.108.213:3000. Repo de docker: niosto602/arbitros-api y el codigo está en el repositorio de github: https://github.com/niosto/Arbitros-API-REST  
+## 🌐 Despliegue
 
-## Contribución
+### Entornos de Producción
 
-1. Fork del repositorio
-2. Crear rama feature (`git checkout -b feature/nueva-funcionalidad`)
-3. Commit cambios (`git commit -m 'Agregar nueva funcionalidad'`)
-4. Push a la rama (`git push origin feature/nueva-funcionalidad`)
-5. Crear Pull Request
+#### Aplicación Principal (Spring Boot)
+- **URL**: http://44.210.108.213:8080
+- **Docker Hub**: `niosto602/spring-arbitros`
+- **Plataforma**: AWS EC2
 
-## Contacto
+#### API REST (Express.js)
+- **URL**: http://44.210.108.213:3000
+- **Docker Hub**: `niosto602/arbitros-api`
+- **Repositorio**: [Arbitros-API-REST](https://github.com/niosto/Arbitros-API-REST)
 
-- [Nicolás Ospina](https://github.com/niosto)
-- [Sebastián Medina](https://github.com/Sebaxdenc)
-- [Sara López](https://github.com/slopma)
-- [Paula Llanos](https://github.com/kirbchy)
+### Despliegue con Docker
+
+```bash
+# Descargar imagen
+docker pull niosto602/spring-arbitros
+
+# Ejecutar contenedor
+docker run -p 8080:8080 niosto602/spring-arbitros
+```
+
+## 📁 Estructura del Proyecto
+
+```
+caba-pro/
+├───.mvn
+│   └───wrapper
+├───src
+│   ├───main
+│   │   ├───java
+│   │   │   └───eafit
+│   │   │       └───caba_pro
+│   │   │           ├───agendar
+│   │   │           ├───config
+│   │   │           ├───controller
+│   │   │           │   └───api
+│   │   │           ├───dto
+│   │   │           ├───model
+│   │   │           ├───repository
+│   │   │           ├───security
+│   │   │           └───service
+│   │   └───resources
+│   │       ├───static
+│   │       │   ├───css
+│   │       │   ├───images
+│   │       │   └───js
+│   │       └───templates
+│   │           ├───admin
+│   │           ├───arbitro
+│   │           ├───coach
+│   │           ├───fragments
+│   │           ├───home
+│   │           ├───login
+│   │           └───pdf
+│   └───test
+│       └───java
+│           └───eafit
+│               └───caba_pro
+│                   └───service
+└───pom.xml
+|
+└───README.md
+    
+```
+
+## 📝 Licencia
+
+Este proyecto está bajo la Licencia MIT. Ver el archivo `LICENSE` para más detalles.
+
+## 👥 Equipo de Desarrollo
+
+| Desarrollador | GitHub | Rol |
+|---------------|--------|-----|
+| Nicolás Ospina | [@niosto](https://github.com/niosto) | Full Stack Developer |
+| Sebastián Medina | [@Sebaxdenc](https://github.com/Sebaxdenc) | Backend Developer |
+| Sara López | [@slopma](https://github.com/slopma) | Frontend Developer |
+| Paula Llanos | [@kirbchy](https://github.com/kirbchy) | QA & Testing |
+
 
