@@ -6,6 +6,13 @@ Sistema integral de gestión deportiva para la administración de torneos, equip
 
 Aplicación web robusta desarrollada con **Spring Boot** y **Thymeleaf** que permite la gestión completa de actividades deportivas. El sistema ofrece herramientas para la asignación inteligente de árbitros, organización de torneos, registro de equipos, seguimiento de entrenadores, y monitoreo de condiciones climáticas para partidos.
 
+## Arquitectura
+
+### Diagrama de Clases
+![Diagrama de clases](<img width="1757" height="1237" alt="image" src="https://github.com/user-attachments/assets/b652cdcd-531c-4da1-942a-832943fd5236" />)
+
+### Diagrama de 
+
 ## Características Principales
 
 ### Gestión Administrativa
