@@ -14,6 +14,7 @@ Aplicación web desarrollada con Spring Boot y Thymeleaf que permite la gestión
 - **Organización de Torneos**: Creación y gestión de competencias
 - **Control de Entrenadores**: Registro y seguimiento de entrenadores
 - **Reportes**: Estadísticas y reportes del sistema
+- Clima y temperatura, usando la API de https://open-meteo.com/ se ofrecen metricas del clima para los partidos futuros y pasados
 
 ## Tecnologías Utilizadas
 
@@ -44,6 +45,9 @@ mvn spring-boot:run
 
 La aplicación estará disponible en `http://localhost:8080`
 
+## Despliegue
+La app está desplegada usando AWS en la direccion: http://44.210.108.213:8080. Puede usarse docker en el repo: niosto602/spring-arbitros  
+tambien se desarrollo una API en ExpressJS disponible en http://44.210.108.213:3000. Repo de docker: niosto602/arbitros-api y el codigo está en el repositorio de github: https://github.com/niosto/Arbitros-API-REST  
 
 ## Contribución
 
