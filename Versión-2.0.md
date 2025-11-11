@@ -2,11 +2,11 @@
 
 Sistema integral de gestión deportiva para la administración de torneos, equipos, árbitros y entrenadores con funcionalidades avanzadas de seguimiento y reportería.
 
-## 📋 Descripción del Proyecto
+## Descripción del Proyecto
 
 Aplicación web robusta desarrollada con **Spring Boot** y **Thymeleaf** que permite la gestión completa de actividades deportivas. El sistema ofrece herramientas para la asignación inteligente de árbitros, organización de torneos, registro de equipos, seguimiento de entrenadores, y monitoreo de condiciones climáticas para partidos.
 
-## ✨ Características Principales
+## Características Principales
 
 ### Gestión Administrativa
 - **Panel de Administración Centralizado**: Control total del sistema desde una interfaz unificada
@@ -81,7 +81,7 @@ mvn spring-boot:run
    - URL: `http://localhost:8080`
    - Consola H2: `http://localhost:8080/h2-console`
 
-## 🌐 Despliegue
+## Despliegue
 
 ### Entornos de Producción
 
@@ -105,7 +105,7 @@ docker pull niosto602/spring-arbitros
 docker run -p 8080:8080 niosto602/spring-arbitros
 ```
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 caba-pro/
@@ -149,11 +149,11 @@ caba-pro/
     
 ```
 
-## 📝 Licencia
+## Licencia
 
 Este proyecto está bajo la Licencia MIT. Ver el archivo `LICENSE` para más detalles.
 
-## 👥 Equipo de Desarrollo
+## Equipo de Desarrollo
 
 | Desarrollador | GitHub | Rol |
 |---------------|--------|-----|
