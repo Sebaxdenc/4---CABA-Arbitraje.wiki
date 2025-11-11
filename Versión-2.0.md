@@ -28,7 +28,7 @@ Aplicación web robusta desarrollada con **Spring Boot** y **Thymeleaf** que per
 - **Sistema de Reportes**: Generación de estadísticas y reportes personalizados
 - **API RESTful**: Servicio de API complementario para integraciones externas
 
-## 🛠️ Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
 ### Backend
 - **Framework**: Spring Boot 3.x
@@ -48,7 +48,7 @@ Aplicación web robusta desarrollada con **Spring Boot** y **Thymeleaf** que per
 - **Infraestructura**: AWS EC2
 - **Contenedores**: Docker
 
-## 🚀 Instalación y Configuración
+##  Instalación y Configuración
 
 ### Prerrequisitos
 
