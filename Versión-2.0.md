@@ -9,9 +9,11 @@ Aplicación web robusta desarrollada con **Spring Boot** y **Thymeleaf** que per
 ## Arquitectura
 
 ### Diagrama de Clases
-![Diagrama de clases](<img width="1757" height="1237" alt="image" src="https://github.com/user-attachments/assets/b652cdcd-531c-4da1-942a-832943fd5236" />)
+<img width="900" height="600" alt="diagra_clases" src="https://github.com/user-attachments/assets/b652cdcd-531c-4da1-942a-832943fd5236"/>
 
-### Diagrama de 
+### Diagrama de Arquitectura
+<img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/a4388130-e6e0-4646-9301-ee80e164cd38" />
+
 
 ## Características Principales
 
