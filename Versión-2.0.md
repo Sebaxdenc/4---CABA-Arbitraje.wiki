@@ -11,9 +11,6 @@ Aplicación web robusta desarrollada con **Spring Boot** y **Thymeleaf** que per
 ### Diagrama de Clases
 <img width="900" height="600" alt="diagra_clases" src="https://github.com/user-attachments/assets/b652cdcd-531c-4da1-942a-832943fd5236"/>
 
-### Diagrama de Arquitectura
-<img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/a4388130-e6e0-4646-9301-ee80e164cd38" />
-
 
 ## Características Principales
 
@@ -65,7 +62,7 @@ Aplicación web robusta desarrollada con **Spring Boot** y **Thymeleaf** que per
 - Java 17 o superior
 - Maven 3.6+
 - Git
-- Docker (opcional, para despliegue)
+- Docker (para despliegue)
 ```
 
 ### Pasos de Instalación
@@ -114,61 +111,14 @@ docker pull niosto602/spring-arbitros
 docker run -p 8080:8080 niosto602/spring-arbitros
 ```
 
-## Estructura del Proyecto
+## Video 
 
-```
-caba-pro/
-├───.mvn
-│   └───wrapper
-├───src
-│   ├───main
-│   │   ├───java
-│   │   │   └───eafit
-│   │   │       └───caba_pro
-│   │   │           ├───agendar
-│   │   │           ├───config
-│   │   │           ├───controller
-│   │   │           │   └───api
-│   │   │           ├───dto
-│   │   │           ├───model
-│   │   │           ├───repository
-│   │   │           ├───security
-│   │   │           └───service
-│   │   └───resources
-│   │       ├───static
-│   │       │   ├───css
-│   │       │   ├───images
-│   │       │   └───js
-│   │       └───templates
-│   │           ├───admin
-│   │           ├───arbitro
-│   │           ├───coach
-│   │           ├───fragments
-│   │           ├───home
-│   │           ├───login
-│   │           └───pdf
-│   └───test
-│       └───java
-│           └───eafit
-│               └───caba_pro
-│                   └───service
-└───pom.xml
-|
-└───README.md
-    
-```
-
-## Licencia
-
-Este proyecto está bajo la Licencia MIT. Ver el archivo `LICENSE` para más detalles.
+- Video de sustentación: https://youtu.be/-SD32qAGE1k 
 
 ## Equipo de Desarrollo
-
-| Desarrollador | GitHub | Rol |
-|---------------|--------|-----|
-| Nicolás Ospina | [@niosto](https://github.com/niosto) | Full Stack Developer |
-| Sebastián Medina | [@Sebaxdenc](https://github.com/Sebaxdenc) | Backend Developer |
-| Sara López | [@slopma](https://github.com/slopma) | Frontend Developer |
-| Paula Llanos | [@kirbchy](https://github.com/kirbchy) | QA & Testing |
+- Nicolás Ospina | [@niosto](https://github.com/niosto)
+- Sebastián Medina | [@Sebaxdenc](https://github.com/Sebaxdenc) 
+- Sara López | [@slopma](https://github.com/slopma) 
+- Paula Llanos | [@kirbchy](https://github.com/kirbchy) 
 
 
