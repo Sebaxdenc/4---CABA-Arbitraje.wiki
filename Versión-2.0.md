@@ -11,6 +11,51 @@ Aplicación web robusta desarrollada con **Spring Boot** y **Thymeleaf** que per
 ### Diagrama de Clases
 <img width="900" height="600" alt="diagra_clases" src="https://github.com/user-attachments/assets/b652cdcd-531c-4da1-942a-832943fd5236"/>
 
+### Diagrama de Arquitectura
+<img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/a4388130-e6e0-4646-9301-ee80e164cd38" />
+
+## Estructura del Proyecto
+```
+caba-pro/
+├───.mvn
+│   └───wrapper
+├───src
+│   ├───main
+│   │   ├───java
+│   │   │   └───eafit
+│   │   │       └───caba_pro
+│   │   │           ├───agendar
+│   │   │           ├───config
+│   │   │           ├───controller
+│   │   │           │   └───api
+│   │   │           ├───dto
+│   │   │           ├───model
+│   │   │           ├───repository
+│   │   │           ├───security
+│   │   │           └───service
+│   │   └───resources
+│   │       ├───static
+│   │       │   ├───css
+│   │       │   ├───images
+│   │       │   └───js
+│   │       └───templates
+│   │           ├───admin
+│   │           ├───arbitro
+│   │           ├───coach
+│   │           ├───fragments
+│   │           ├───home
+│   │           ├───login
+│   │           └───pdf
+│   └───test
+│       └───java
+│           └───eafit
+│               └───caba_pro
+│                   └───service
+└───pom.xml
+|
+└───README.md
+    
+```
 
 ## Características Principales
 
